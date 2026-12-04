@@ -47,7 +47,7 @@ https://open-meteo.com/en/docs
 
 1. Clone the repository:
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+  git clone https://github.com/sabin-dev11/skyscape-weather-app.git
 
 2. Navigate to the project folder:
 
